@@ -25,6 +25,10 @@ projects:
     description: "גלו אמנים פופולריים ושירים חדשים במאגר המוזיקה היהודית הגדול. חיפוש והורדה קלה של שירים מכל הז'אנרים"
     image: 'photos/shir-bot.png'
     tags: ['Web', 'מוזיקה']
+  - title: 'Music Automatic'
+    url: 'https://nhlocal.github.io/Music-Automatic/'
+    description: 'תוכנה ל-Windows לארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות'
+    tags: ['תוכנה', 'מוזיקה']
   - title: 'Net Flow'
     url: 'https://github.com/NHLOCAL/net_flow'
     description: 'דפדפן Android קליל בעברית, שמתאים במיוחד לטלפונים עם מסך קטן או חצי טאצ׳ ולגלישה מסוננת כמו נטפרי. כולל חיפוש מהיר, סימניות וסרגל ניווט קומפקטי שמשאיר יותר מקום לאתרים'
@@ -79,10 +83,6 @@ projects:
     url: 'https://github.com/NHLOCAL/is-this-bible'
     description: 'מודל AI המזהה אם פסוק נתון הוא מהתנ"ך, עם רמת דיוק גבוהה בעברית'
     tags: ['AI', 'Python']
-  - title: 'Music Automatic'
-    url: 'https://nhlocal.github.io/Music-Automatic/'
-    description: 'תוכנה ל-Windows לארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות'
-    tags: ['תוכנה', 'מוזיקה']
   - title: 'ג''יבריש לעברית'
     url: 'https://github.com/NHLOCAL/jibrish-to-hebrew'
     description: 'פונקציה הממירה טקסט עברי משובש לעברית תקנית. מתאים במיוחד עבור קבצי mp3 ישנים'
