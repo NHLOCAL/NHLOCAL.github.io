@@ -28,6 +28,7 @@ projects:
   - title: 'Music Automatic'
     url: 'https://nhlocal.github.io/Music-Automatic/'
     description: 'תוכנה ל-Windows לארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות'
+    image: 'https://nhlocal.github.io/Music-Automatic/assets/review.webp?v=4'
     tags: ['תוכנה', 'מוזיקה']
   - title: 'Net Flow'
     url: 'https://github.com/NHLOCAL/net_flow'
