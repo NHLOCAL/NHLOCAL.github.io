@@ -80,8 +80,8 @@ projects:
     description: 'מודל AI המזהה אם פסוק נתון הוא מהתנ"ך, עם רמת דיוק גבוהה בעברית'
     tags: ['AI', 'Python']
   - title: 'Music Automatic'
-    url: 'https://github.com/NHLOCAL/Music-Automatic'
-    description: 'כלי לסידור אוטומטי של תיקיות מוזיקה באמצעות אוטומציה מתקדמת (בתהליך בנייה מתמשך)'
+    url: 'https://nhlocal.github.io/Music-Automatic/'
+    description: 'תוכנה ל-Windows לארגון ספריית המוזיקה, זיהוי אלבומים כפולים ותיקון שמות ותגיות'
     tags: ['תוכנה', 'מוזיקה']
   - title: 'ג''יבריש לעברית'
     url: 'https://github.com/NHLOCAL/jibrish-to-hebrew'
